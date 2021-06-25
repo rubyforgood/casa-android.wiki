@@ -1,1 +1,1 @@
-Welcome to the casa-android wiki!
+[How to manage app signing](https://github.com/rubyforgood/casa-android/wiki/How-to-manage-app-signing)
