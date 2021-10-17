@@ -1,3 +1,5 @@
+If the google play key was lost, contact google support to request a key reset.
+
 If the app is not signed properly, a url bar will be shown at the top of the page.  
 <img src="https://raw.githubusercontent.com/FireLemons/DocumentationMaterials/main/img/untrustedTWA.png?v=4&amp;s=200" alt="untrusted TWA" height="500px">
 
