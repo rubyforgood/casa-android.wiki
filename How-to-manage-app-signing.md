@@ -36,4 +36,4 @@ It should look something like `SHA256: CC:92:56:F9:DE:F0:A1:AD:9F:B0:C1:45:12:C7
 Copy the part starting at `CC:92...` and set an environment variable where the website is hosted called `ANDROID_CERTIFICATE_FINGERPRINT` to the value
 
 
-See https://developer.android.com/studio/publish/app-signing#generate-key for updates
+See https://developer.android.com/studio/publish/app-signing#generate-key
